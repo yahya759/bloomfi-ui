@@ -7,6 +7,8 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import WhatIsBloom from './components/WhatIsBloom';
 import FeatureCards from './components/FeatureCards';
+import Supporters from './components/Supporters';
+import UseCases from './components/UseCases';
 import Footer from './components/Footer';
 
 export default function App() {
@@ -26,6 +28,12 @@ export default function App() {
 
         {/* Structured 3-column features representation */}
         <FeatureCards />
+
+        {/* Supporters / Investors Row */}
+        <Supporters />
+
+        {/* Use Cases section with Business Card */}
+        <UseCases />
 
         {/* Regulatory footer info */}
         <Footer />
