@@ -1,0 +1,6 @@
+{
+  "name": "BloomFi",
+  "description": "Where money grows. A programmable, utility-driven stable token webpage exactly matching the provided style guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
